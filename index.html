@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Company Discovery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container home-page">
+    <section class="hero hero-split">
+      <div class="hero-copy">
+        <h1>Discover B2B companies, then download ready‑to‑use recommendations.</h1>
+        <p class="lead hero-lead">
+          Search across sectors and countries, shortlist interesting companies, and export
+          a detailed recommendation card in one click.
+        </p>
+        <div class="hero-highlights">
+          <div class="hero-highlight-pill">North Africa industrial focus</div>
+          <div class="hero-highlight-pill">Curated data, not raw lists</div>
+          <div class="hero-highlight-pill">Instant PDF download</div>
+        </div>
+        <div class="controls hero-controls filter-row">
+          <div class="filter-field filter-search">
+            <span class="filter-label">Search</span>
+            <input id="search" type="search" placeholder="Search companies by name..." />
+          </div>
+
+          <div class="filter-field">
+            <span class="filter-label">Sector</span>
+            <select id="filter-sector">
+              <option value="">All Sectors</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <span class="filter-label">Country</span>
+            <select id="filter-country">
+              <option value="">All Countries</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <span class="filter-label">Market</span>
+            <select id="filter-market">
+              <option value="">All Markets</option>
+              <option value="Public">Public</option>
+              <option value="Private">Private</option>
+            </select>
+          </div>
+        </div>
+        <p class="hero-meta">
+          Showing live demo data. Click a card to open full company details and download the PDF recommendation.
+        </p>
+      </div>
+      <aside class="hero-panel">
+        <div class="hero-panel-card">
+          <h3>How it works</h3>
+          <ol>
+            <li>Filter by sector, country, or market type.</li>
+            <li>Open a company card to review the snapshot.</li>
+            <li>Download a ready‑formatted PDF recommendation.</li>
+          </ol>
+        </div>
+        <div class="hero-panel-card hero-panel-metric">
+          <div class="metric-number">30</div>
+          <div class="metric-label">sample companies</div>
+          <p>Curated across plastics, chemicals, metals, construction and more.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="results-section">
+      <header class="results-header">
+        <h2>Explore the company gallery</h2>
+        <p>Click any card to open full details and export a PDF recommendation.</p>
+      </header>
+      <div id="company-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <!-- Chat Bot Panel -->
+  <div id="chat-bot">
+    <div id="chat-toggle" class="chat-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 3.05 1.05 4.42L2 22l5.58-1.05C9.95 21.64 11.46 22 13 22h7c1.1 0 2-.9 2-2V12c0-5.52-4.48-10-10-10z" fill="white"/>
+      </svg>
+    </div>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <h4>Support Chat</h4>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot">Hi! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chat-input-field" placeholder="Type your message...">
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

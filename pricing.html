@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container pricing-page">
+    <section class="pricing-hero">
+      <div class="pricing-hero-copy">
+        <h1>Buy recommendations first</h1>
+        <p class="pricing-lead">
+          Start with on‑demand recommendations for the companies you care about,
+          then upgrade to a subscription pack when your team is ready.
+        </p>
+        <ul class="pricing-bullets">
+          <li>High‑quality, curated B2B recommendations</li>
+          <li>No commitment – pay only for what you need</li>
+          <li>Scale later with monthly packs for teams</li>
+        </ul>
+      </div>
+      <div class="pricing-hero-highlight">
+        <h2>Recommendation bundles</h2>
+        <p class="highlight-caption">Perfect for trying T5 with a few key targets.</p>
+        <div class="rec-bundles">
+          <div class="bundle-card">
+            <div class="bundle-pill">Starter</div>
+            <h3>1 recommendation</h3>
+            <p class="bundle-price">800 MAD</p>
+            <p class="bundle-note">Single detailed recommendation PDF.</p>
+            <button class="btn primary">Get 1 recommendation</button>
+          </div>
+          <div class="bundle-card bundle-card-featured">
+            <div class="bundle-pill best-value">Most popular</div>
+            <h3>5 recommendations</h3>
+            <p class="bundle-price">1,500 MAD</p>
+            <p class="bundle-note">Bundle of 5 with built‑in savings.</p>
+            <button class="btn primary">Get 5 recommendations</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section">
+      <header class="pricing-section-header">
+        <h2>Plans for teams that buy every month</h2>
+        <p>Choose a subscription pack if you regularly need fresh recommendations.</p>
+      </header>
+      <div class="grid pricing-grid">
+        <div class="card price-card">
+          <h3>Freemium</h3>
+          <div class="price">Free</div>
+          <p>7‑day trial • basic discovery features.</p>
+          <ul class="plan-list">
+            <li>Browse public companies</li>
+            <li>Save favourites</li>
+            <li>Limited recommendation previews</li>
+          </ul>
+          <button class="btn">Start for free</button>
+        </div>
+
+        <div class="card price-card price-card-featured">
+          <div class="plan-pill">Starter / TPE</div>
+          <h3>Starter / TPE</h3>
+          <div class="price">1 000 MAD / mois</div>
+          <p>Une veille de base asynchrone (rapports hebdomadaires) sur un sous-secteur hyper-localisé.</p>
+          <ul class="plan-list">
+            <li>Rapports hebdomadaires clairs et actionnables</li>
+            <li>Couverture d’un sous‑secteur précis (ex: sous‑traitance mécanique à Casablanca)</li>
+            <li>Idéal pour les petites structures qui démarrent leur veille</li>
+          </ul>
+          <button class="btn primary">Choisir Starter / TPE</button>
+        </div>
+
+        <div class="card price-card">
+          <div class="plan-pill">Growth / PME Régionale</div>
+          <h3>Growth / PME Régionale</h3>
+          <div class="price">1 900 MAD / mois</div>
+          <p>Veille quotidienne avec alertes de signaux faibles sur un secteur entier au niveau national.</p>
+          <ul class="plan-list">
+            <li>Veille quotidienne structurée sur l’ensemble d’un secteur</li>
+            <li>Alertes d’opportunités et de risques (signaux faibles)</li>
+            <li>Tracking des événements physiques (salons, forums, rencontres)</li>
+          </ul>
+          <button class="btn">Choisir Growth / PME</button>
+        </div>
+
+        <div class="card price-card">
+          <div class="plan-pill">Custom</div>
+          <h3>Enterprise Pack</h3>
+          <div class="price">Let’s talk</div>
+          <p>For large volumes, custom SLAs and security reviews.</p>
+          <ul class="plan-list">
+            <li>Unlimited workspaces</li>
+            <li>Custom reporting</li>
+            <li>Dedicated success manager</li>
+          </ul>
+          <button class="btn">Contact Sales</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Chat Bot Panel -->
+  <div id="chat-bot">
+    <div id="chat-toggle" class="chat-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 3.05 1.05 4.42L2 22l5.58-1.05C9.95 21.64 11.46 22 13 22h7c1.1 0 2-.9 2-2V12c0-5.52-4.48-10-10-10z" fill="white"/>
+      </svg>
+    </div>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <h4>Support Chat</h4>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot">Hi! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chat-input-field" placeholder="Type your message...">
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
